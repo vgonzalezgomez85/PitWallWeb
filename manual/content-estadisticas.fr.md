@@ -46,9 +46,9 @@ L'ancienne *Grille compacte* n'existe plus : si tu l'avais choisie (ou si tu ouv
 
 ---
 
-## 2. Live-stats : les 3 onglets
+## 2. Live-stats : les onglets
 
-Live-stats est la vue de statistiques. Elle a trois onglets et chacun répond à une question différente.
+Live-stats est la vue de statistiques. Elle a cinq onglets et chacun répond à une question différente. Si tu ne sais pas ce qu'est une donnée, passe la souris sur son nom (ou touche-le sur ton mobile) : celles qui ont un **soulignement en pointillés** affichent une courte explication.
 
 **Manche actuelle.**
 
@@ -68,7 +68,15 @@ La position estimée **à la fin de la course**, quand vous aurez tous complét�
 
 Le rendement de chaque voie. Certaines voies sont plus rapides que d'autres. Ici tu vois les différences entre C1, C2, C3… Regarde-le pour savoir si ta voie actuelle t'aide ou te pénalise, et quelles voies il te reste à rouler.
 
-**Règle rapide :** *Manche actuelle* = la photo de l'instant. *Projeté* = comment tu finis. *Voie* = pourquoi ton rythme change de manche en manche.
+**Écart par manche.**
+
+Les tours de retard de chaque équipe ou pilote sur le leader **à la fin de chaque manche**, en graphique (une ligne par participant, le leader à 0 en haut) et en **grille** (lignes = participants, colonnes = manches). C'est la même chose que « Écart au leader » et « Écart (grille) » dans Résultats, mais pendant la course. Seules les manches **terminées** comptent, et la vue se met à jour à la fin de chacune. Dans la grille, tu choisis si l'écart est **au leader** ou **à celui de devant**, et tu peux cocher de 2 à 4 participants pour voir l'écart entre eux seulement. Regarde-le pour savoir *dans quelle manche* tu as gagné ou perdu du terrain.
+
+**Dispersion par voie.**
+
+Tous les tours de la course, y compris ceux de la manche en cours, chacun sous forme de **point** dans la colonne de sa voie : plus il est haut, plus il est lent. La **barre blanche** est la **médiane** des tours propres de cette voie ; sous le graphique s'affichent celle de chaque voie et son nombre de tours. Un nuage **bas** = une voie rapide ; un nuage **serré** = une voie régulière ; les points isolés en haut sont des tours à problème. Si tu choisis ton équipe ou ton pilote, tes tours sont en couleur et ceux des autres en gris : tu vois dans quelle voie tu fais mieux que les autres et dans laquelle moins bien. Avec **« Avec sorties et arrêts aux stands »**, ces tours s'ajoutent (▲ sortie, ◆ arrêt). Dans les courses très longues, un **échantillon** des tours est dessiné (le graphique le signale) ; les sorties, les arrêts et les médianes utilisent toujours tous les tours.
+
+**Règle rapide :** *Manche actuelle* = la photo de l'instant. *Projeté* = comment tu finis. *Voie* = pourquoi ton rythme change de manche en manche. *Écart par manche* = où le terrain s'est gagné ou perdu. *Dispersion* = quelle voie est la plus rapide et la plus régulière.
 
 ---
 
@@ -234,7 +242,7 @@ Quand deux pilotes ont le même nombre de tours, c'est d'abord **qui a passé la
 
 ## 9. La vue Résultats (après la course)
 
-Quand la course se termine, **Résultats** est l'endroit où l'on analyse tout tranquillement. Elle a plusieurs **onglets** ; chacun répond à une question différente. En haut, tu vois toujours le **meilleur tour de la course** (qui et sur quelle voie).
+Quand la course se termine, **Résultats** est l'endroit où l'on analyse tout tranquillement. Elle a plusieurs **onglets** ; chacun répond à une question différente. En haut, tu vois toujours le **meilleur tour de la course** (qui et sur quelle voie). Comme en direct, passe la souris sur (ou touche) le nom de toute donnée soulignée en pointillés pour voir ce qu'elle signifie.
 
 ### Résultats (la grille par voie)
 
@@ -252,6 +260,10 @@ Il sert à voir **sur quelles voies tu rends le mieux ou le moins bien**, pas se
 **Courses à passages / répétition de voie.** Si la même voie est courue plusieurs fois, chaque voie se **dédouble par occurrence** (`1/2`, `2/2`…), pour comparer ton 1er passage avec le 2e par le même endroit.
 
 ![img: st-ocurrencia.png]
+
+### Dispersion par voie
+
+Le même graphique que l'onglet **Dispersion par voie** du direct, pour toute la course : chaque tour est un point dans la colonne de sa voie et la barre blanche, la médiane de ses tours propres. Il répond à : *quelle voie était la rapide ? Dans laquelle ai-je été le moins régulier ?*
 
 ### Progression (tour par tour)
 
@@ -275,7 +287,7 @@ Ta distance au leader **au fil du temps** (tu peux borner la plage de manches). 
 
 ![img: st-gapgrid.png]
 
-La même idée mais en **tableau** : lignes = équipes, colonnes = manches, et chaque cellule les **tours de retard** à la clôture de cette manche (0 = leader). Le **bord doré** signale qu'il y a eu un **pit-stop** dans cette manche. Sous chaque « M{n} » figure l'**heure réelle** de départ de cette manche (dans ton heure locale ; survole pour voir la date et l'heure complètes) ; si une manche franchit **minuit**, son en-tête est surligné en **doré** pour le repérer d'un coup d'œil. Tu peux choisir 2 à 4 équipes pour voir l'écart **entre elles** (pas seulement contre le leader).
+La même idée mais en **tableau** : lignes = équipes, colonnes = manches, et chaque cellule les **tours de retard** à la clôture de cette manche (0 = leader). Le **bord doré** signale qu'il y a eu un **pit-stop** dans cette manche. Sous chaque « M{n} » figure l'**heure réelle** de départ de cette manche (dans ton heure locale ; survole pour voir la date et l'heure complètes) ; si une manche franchit **minuit**, son en-tête est surligné en **doré** pour le repérer d'un coup d'œil. Tu peux choisir 2 à 4 équipes pour voir l'écart **entre elles** (pas seulement contre le leader). Avec le sélecteur **Écart**, tu passes de **au leader** à **à celui de devant** : les tours d'avance qu'avait sur toi celui qui te précédait à la clôture de chaque manche.
 
 ### Statistiques avancées
 
@@ -341,6 +353,7 @@ L'**écart** de ce tableau se lit **« a 2,8 v (35,5\") »** : la distance en to
 - **Voie de départ** — la voie depuis laquelle tu as démarré ; dans la grille des résultats, elle est marquée par un cadre bleu.
 - **V/h** — dans l'onglet Pilotes, tours par heure de volant : les tours du pilote divisés par son temps au volant. Sert à comparer des pilotes qui n'ont pas conduit le même temps.
 - **Sin fichar (non pointé)** — dans l'onglet Pilotes, la ligne de chaque équipe qui regroupe les tours qu'on ne peut attribuer à aucun pilote : manches sans pointage QR ou tours antérieurs au premier pointage.
+- **Médiane** — le temps qui se trouve au milieu quand on trie les tours : la moitié sont plus rapides et l'autre moitié plus lents. Contrairement à la moyenne, un mauvais tour isolé ne la fait pas bouger. C'est la barre blanche du graphique de dispersion.
 
 ---
 

@@ -64,7 +64,7 @@
     <div class="toc-ttl">Contenido</div>
     <ol>
       <li><a href="#directo">La pantalla en directo</a></li>
-      <li><a href="#pestanas">Las 3 pestañas</a></li>
+      <li><a href="#pestanas">Las pestañas</a></li>
       <li><a href="#panel">Tu panel</a></li>
       <li><a href="#lap">PitWall Lap: tu carrera en el móvil</a></li>
       <li><a href="#pole">Pole en directo</a></li>
@@ -125,8 +125,8 @@
 
     <section id="pestanas">
       <div class="num">// 02</div>
-      <h2>Live-stats: las 3 pestañas</h2>
-      <p>Live-stats es la vista de estadísticas. Tiene tres pestañas y cada una responde a una pregunta distinta.</p>
+      <h2>Live-stats: las pestañas</h2>
+      <p>Live-stats es la vista de estadísticas. Tiene cinco pestañas y cada una responde a una pregunta distinta. Si no sabes qué es un dato, pasa el ratón por encima de su nombre (o tócalo en el móvil): los que llevan un <b>subrayado punteado</b> muestran una explicación breve.</p>
 
       <h3>Manga actual</h3>
       <figure class="shot">
@@ -152,9 +152,15 @@
       </figure>
       <p>Qué rinde cada carril. Unos carriles son más rápidos que otros. Aquí ves las diferencias entre C1, C2, C3… Míralo para saber si tu carril actual te ayuda o te penaliza, y qué carriles te quedan por rodar.</p>
 
+      <h3>Gap por manga</h3>
+      <p>Las vueltas que cada equipo o piloto lleva por detrás del líder <b>al terminar cada manga</b>, en una gráfica (una línea por participante, con el líder en 0 arriba) y en una <b>rejilla</b> (filas = participantes, columnas = mangas). Es lo mismo que «Gap al líder» y «Gap (rejilla)» de Resultados, pero mientras se corre. Solo cuentan las mangas <b>terminadas</b>, y se actualiza al acabar cada una. En la rejilla eliges si el gap es <b>al líder</b> o <b>al de delante</b>, y puedes marcar de 2 a 4 participantes para ver el gap solo entre ellos. Míralo para saber <i>en qué manga</i> ganaste o perdiste terreno.</p>
+
+      <h3>Dispersión por carril</h3>
+      <p>Todas las vueltas de la carrera, también las de la manga en curso, cada una como un <b>punto</b> en la columna de su carril: cuanto más arriba, más lenta. La <b>raya blanca</b> es la <b>mediana</b> de las vueltas limpias de ese carril; debajo de la gráfica sale la de cada carril con su número de vueltas. Una nube <b>baja</b> es un carril rápido; una nube <b>apretada</b>, un carril regular; los puntos sueltos por arriba son vueltas con problemas. Si eliges tu equipo o piloto, tus vueltas salen en color y las del resto en gris: ves en qué carril vas mejor que los demás y en cuál peor. Con <b>«Con salidas y pit-stops»</b> se añaden esas vueltas (▲ salida, ◆ pit-stop). En carreras muy largas se pinta una <b>muestra</b> de las vueltas (la gráfica lo avisa); las salidas, los pits y las medianas usan siempre todas.</p>
+
       <div class="summary">
         <div class="tag">Regla rápida</div>
-        <p><b>Manga actual</b> = la foto de ahora. <b>Proyectada</b> = cómo acabas. <b>Carril</b> = por qué tu ritmo cambia de manga a manga.</p>
+        <p><b>Manga actual</b> = la foto de ahora. <b>Proyectada</b> = cómo acabas. <b>Carril</b> = por qué tu ritmo cambia de manga a manga. <b>Gap por manga</b> = dónde se ganó o se perdió terreno. <b>Dispersión</b> = qué carril es más rápido y más regular.</p>
       </div>
     </section>
 
@@ -335,7 +341,7 @@
     <section id="resultados">
       <div class="num">// 09</div>
       <h2>La vista de Resultados (después de la carrera)</h2>
-      <p>Cuando la carrera termina, <b>Resultados</b> es donde se analiza todo con calma. Tiene varias <b>pestañas</b>; cada una responde a una pregunta distinta. Arriba siempre ves la <b>vuelta rápida de la carrera</b> (quién y en qué carril).</p>
+      <p>Cuando la carrera termina, <b>Resultados</b> es donde se analiza todo con calma. Tiene varias <b>pestañas</b>; cada una responde a una pregunta distinta. Arriba siempre ves la <b>vuelta rápida de la carrera</b> (quién y en qué carril). Igual que en directo, pasa el ratón (o toca) el nombre de cualquier dato con subrayado punteado para ver qué significa.</p>
 
       <h3>Resultados (la parrilla por carril)</h3>
       <figure class="shot">
@@ -358,6 +364,9 @@
         <img src="manual/img/st-ocurrencia.png" loading="lazy" alt="Resultados, comparativa desdoblada por ocurrencia de carril">
         <figcaption>Cada carril desdoblado por ocurrencia (1/2, 2/2…) en carreras de pasadas.</figcaption>
       </figure>
+
+      <h3>Dispersión por carril</h3>
+      <p>La misma gráfica que la pestaña <b>Dispersión por carril</b> del directo, con la carrera completa: cada vuelta es un punto en la columna de su carril y la raya blanca, la mediana de sus vueltas limpias. Responde: <i>¿qué carril era el rápido? ¿En cuál fui más irregular?</i></p>
 
       <h3>Progresión (vuelta a vuelta)</h3>
       <figure class="shot">
@@ -389,7 +398,7 @@
         <img src="manual/img/st-gapgrid.png" loading="lazy" alt="Resultados, rejilla de gap por manga">
         <figcaption>El gap en tabla: filas equipos, columnas mangas, y las vueltas de desventaja por celda.</figcaption>
       </figure>
-      <p>La misma idea pero en <b>tabla</b>: filas = equipos, columnas = mangas, y cada celda las <b>vueltas de desventaja</b> al cierre de esa manga (0 = líder). El <b>borde dorado</b> avisa de que hubo <b>pit-stop</b> en esa manga. Debajo de cada «M{n}» se ve la <b>hora real</b> a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la <b>medianoche</b>, su cabecera se resalta en <b>dorado</b> para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap <b>entre ellos</b> (no solo contra el líder).</p>
+      <p>La misma idea pero en <b>tabla</b>: filas = equipos, columnas = mangas, y cada celda las <b>vueltas de desventaja</b> al cierre de esa manga (0 = líder). El <b>borde dorado</b> avisa de que hubo <b>pit-stop</b> en esa manga. Debajo de cada «M{n}» se ve la <b>hora real</b> a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la <b>medianoche</b>, su cabecera se resalta en <b>dorado</b> para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap <b>entre ellos</b> (no solo contra el líder). Con el selector <b>Gap</b> cambias entre <b>al líder</b> y <b>al de delante</b>: las vueltas que te sacaba el que iba justo por delante al cierre de cada manga.</p>
 
       <h3>Estadísticas avanzadas</h3>
       <figure class="shot">
@@ -469,6 +478,7 @@
         <li><b>Carril de salida</b> — el carril desde el que arrancaste; en la parrilla de resultados se marca con un recuadro azul.</li>
         <li><b>V/h</b> — en la pestaña Pilotos, vueltas por hora al volante: las vueltas del piloto entre su tiempo al volante. Sirve para comparar pilotos que condujeron tiempos distintos.</li>
         <li><b>Sin fichar</b> — en la pestaña Pilotos, la fila de cada equipo con las vueltas que no se pueden asignar a ningún piloto: mangas sin fichaje QR o vueltas anteriores al primer fichaje.</li>
+        <li><b>Mediana</b> — el tiempo que queda en medio al ordenar las vueltas: la mitad son más rápidas y la otra mitad, más lentas. A diferencia de la media, una vuelta mala aislada no la mueve. Es la raya blanca de la gráfica de dispersión.</li>
       </ul>
     </section>
 

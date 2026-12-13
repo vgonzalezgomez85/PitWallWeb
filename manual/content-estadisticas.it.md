@@ -46,9 +46,9 @@ La vecchia *Griglia compatta* non esiste più: se l'avevi scelta (o apri un link
 
 ---
 
-## 2. Live-stats: le 3 schede
+## 2. Live-stats: le schede
 
-Live-stats è la vista delle statistiche. Ha tre schede e ognuna risponde a una domanda diversa.
+Live-stats è la vista delle statistiche. Ha cinque schede e ognuna risponde a una domanda diversa. Se non sai cos'è un dato, passa il mouse sopra il suo nome (o toccalo sul telefono): quelli con una **sottolineatura a puntini** mostrano una breve spiegazione.
 
 **Manche attuale.**
 
@@ -68,7 +68,15 @@ La posizione stimata **alla fine della gara**, quando tutti avrete completato tu
 
 Quanto rende ogni corsia. Alcune corsie sono più veloci di altre. Qui vedi le differenze tra C1, C2, C3… Guardala per sapere se la tua corsia attuale ti aiuta o ti penalizza, e quali corsie ti restano da girare.
 
-**Regola rapida:** *Manche attuale* = la foto di adesso. *Proiettata* = come finisci. *Corsia* = perché il tuo ritmo cambia da manche a manche.
+**Distacco per manche.**
+
+I giri che ogni squadra o pilota ha di ritardo sul leader **alla fine di ogni manche**, in un grafico (una linea per partecipante, con il leader a 0 in alto) e in una **griglia** (righe = partecipanti, colonne = manche). È lo stesso di «Distacco dal leader» e «Distacco (griglia)» in Risultati, ma durante la gara. Contano solo le manche **finite**, e si aggiorna alla fine di ognuna. Nella griglia scegli se il distacco è **dal leader** o **da chi ti precede**, e puoi selezionare da 2 a 4 partecipanti per vedere il distacco solo tra loro. Guardalo per sapere *in quale manche* hai guadagnato o perso terreno.
+
+**Dispersione per corsia.**
+
+Tutti i giri della gara, anche quelli della manche in corso, ognuno come un **punto** nella colonna della sua corsia: più è in alto, più è lento. La **barra bianca** è la **mediana** dei giri puliti di quella corsia; sotto il grafico compare quella di ogni corsia con il numero di giri. Una nuvola **bassa** è una corsia veloce; una nuvola **compatta**, una corsia regolare; i punti isolati in alto sono giri con problemi. Se scegli la tua squadra o il tuo pilota, i tuoi giri sono a colori e quelli degli altri in grigio: vedi in quale corsia vai meglio degli altri e in quale peggio. Con **«Con uscite e pit-stop»** si aggiungono quei giri (▲ uscita, ◆ pit-stop). Nelle gare molto lunghe si disegna un **campione** dei giri (il grafico lo segnala); uscite, pit-stop e mediane usano sempre tutti i giri.
+
+**Regola rapida:** *Manche attuale* = la foto di adesso. *Proiettata* = come finisci. *Corsia* = perché il tuo ritmo cambia da manche a manche. *Distacco per manche* = dove si è guadagnato o perso terreno. *Dispersione* = quale corsia è più veloce e più regolare.
 
 ---
 
@@ -234,7 +242,7 @@ Quando due piloti hanno gli stessi giri, decide per prima cosa **chi ha tagliato
 
 ## 9. La vista Risultati (dopo la gara)
 
-Quando la gara termina, **Risultati (“Resultados”)** è dove si analizza tutto con calma. Ha varie **schede**; ognuna risponde a una domanda diversa. In alto vedi sempre il **giro veloce della gara** (chi e su quale corsia).
+Quando la gara termina, **Risultati (“Resultados”)** è dove si analizza tutto con calma. Ha varie **schede**; ognuna risponde a una domanda diversa. In alto vedi sempre il **giro veloce della gara** (chi e su quale corsia). Come in diretta, passa il mouse sopra (o tocca) il nome di qualsiasi dato sottolineato a puntini per vedere cosa significa.
 
 ### Risultati (la griglia per corsia)
 
@@ -252,6 +260,10 @@ Serve a vedere **su quali corsie rendi meglio o peggio**, non solo il tuo numero
 **Gare di passate / ripeti-corsia.** Se la stessa corsia si corre più volte, ogni corsia si **sdoppia per occorrenza** (`1/2`, `2/2`…), per confrontare la tua 1ª passata con la 2ª sullo stesso punto.
 
 ![img: st-ocurrencia.png]
+
+### Dispersione per corsia
+
+Lo stesso grafico della scheda **Dispersione per corsia** della diretta, per tutta la gara: ogni giro è un punto nella colonna della sua corsia e la barra bianca è la mediana dei suoi giri puliti. Risponde a: *quale corsia era quella veloce? In quale sono stato meno regolare?*
 
 ### Progressione (giro per giro)
 
@@ -275,7 +287,7 @@ La tua distanza dal leader **lungo il tempo** (puoi restringere l'intervallo di 
 
 ![img: st-gapgrid.png]
 
-La stessa idea ma in **tabella**: righe = squadre, colonne = manche, e ogni cella i **giri di svantaggio** alla chiusura di quella manche (0 = leader). Il **bordo dorato** avvisa che c'è stato un **pit-stop** in quella manche. Sotto ogni «M{n}» compare l'**ora reale** in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la **mezzanotte**, la sua intestazione viene evidenziata in **dorato** per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap **tra di loro** (non solo contro il leader).
+La stessa idea ma in **tabella**: righe = squadre, colonne = manche, e ogni cella i **giri di svantaggio** alla chiusura di quella manche (0 = leader). Il **bordo dorato** avvisa che c'è stato un **pit-stop** in quella manche. Sotto ogni «M{n}» compare l'**ora reale** in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la **mezzanotte**, la sua intestazione viene evidenziata in **dorato** per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap **tra di loro** (non solo contro il leader). Con il selettore **Distacco** passi da **dal leader** a **da chi ti precede**: i giri di vantaggio che aveva su di te chi ti stava subito davanti alla chiusura di ogni manche.
 
 ### Statistiche avanzate
 
@@ -341,6 +353,7 @@ Il **gap** di questa tabella si legge **"a 2,8 v (35,5\")"**: la distanza in gir
 - **Corsia di partenza** — la corsia da cui sei partito; nella griglia dei risultati è segnata con un riquadro blu.
 - **V/h** — nella scheda Piloti, giri per ora di guida: i giri del pilota divisi per il suo tempo alla guida. Serve a confrontare piloti che hanno guidato per tempi diversi.
 - **Sin fichar (senza check-in)** — nella scheda Piloti, la riga di ogni squadra con i giri che non si possono assegnare a nessun pilota: manche senza check-in QR o giri precedenti al primo check-in.
+- **Mediana** — il tempo che sta nel mezzo quando ordini i giri: metà sono più veloci e l'altra metà più lenti. A differenza della media, un singolo giro storto non la sposta. È la barra bianca del grafico di dispersione.
 
 ---
 

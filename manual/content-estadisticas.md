@@ -46,9 +46,9 @@ La antigua *Cuadrícula compacta* ya no existe: si la tenías elegida (o abres u
 
 ---
 
-## 2. Live-stats: las 3 pestañas
+## 2. Live-stats: las pestañas
 
-Live-stats es la vista de estadísticas. Tiene tres pestañas y cada una responde a una pregunta distinta.
+Live-stats es la vista de estadísticas. Tiene cinco pestañas y cada una responde a una pregunta distinta. Si no sabes qué es un dato, pasa el ratón por encima de su nombre (o tócalo en el móvil): los que llevan un **subrayado punteado** muestran una explicación breve.
 
 **Manga actual.**
 
@@ -68,7 +68,15 @@ La posición estimada **al final de la carrera**, cuando todos hayáis completad
 
 Qué rinde cada carril. Unos carriles son más rápidos que otros. Aquí ves las diferencias entre C1, C2, C3… Míralo para saber si tu carril actual te ayuda o te penaliza, y qué carriles te quedan por rodar.
 
-**Regla rápida:** *Manga actual* = la foto de ahora. *Proyectada* = cómo acabas. *Carril* = por qué tu ritmo cambia de manga a manga.
+**Gap por manga.**
+
+Las vueltas que cada equipo o piloto lleva por detrás del líder **al terminar cada manga**, en una gráfica (una línea por participante, con el líder en 0 arriba) y en una **rejilla** (filas = participantes, columnas = mangas). Es lo mismo que «Gap al líder» y «Gap (rejilla)» de Resultados, pero mientras se corre. Solo cuentan las mangas **terminadas**, y se actualiza al acabar cada una. En la rejilla eliges si el gap es **al líder** o **al de delante**, y puedes marcar de 2 a 4 participantes para ver el gap solo entre ellos. Míralo para saber *en qué manga* ganaste o perdiste terreno.
+
+**Dispersión por carril.**
+
+Todas las vueltas de la carrera, también las de la manga en curso, cada una como un **punto** en la columna de su carril: cuanto más arriba, más lenta. La **raya blanca** es la **mediana** de las vueltas limpias de ese carril; debajo de la gráfica sale la de cada carril con su número de vueltas. Una nube **baja** es un carril rápido; una nube **apretada**, un carril regular; los puntos sueltos por arriba son vueltas con problemas. Si eliges tu equipo o piloto, tus vueltas salen en color y las del resto en gris: ves en qué carril vas mejor que los demás y en cuál peor. Con **«Con salidas y pit-stops»** se añaden esas vueltas (▲ salida, ◆ pit-stop). En carreras muy largas se pinta una **muestra** de las vueltas (la gráfica lo avisa); las salidas, los pits y las medianas usan siempre todas.
+
+**Regla rápida:** *Manga actual* = la foto de ahora. *Proyectada* = cómo acabas. *Carril* = por qué tu ritmo cambia de manga a manga. *Gap por manga* = dónde se ganó o se perdió terreno. *Dispersión* = qué carril es más rápido y más regular.
 
 ---
 
@@ -236,7 +244,7 @@ Cuando dos pilotos tienen las mismas vueltas, lo primero que decide es **quién 
 
 ## 9. La vista de Resultados (después de la carrera)
 
-Cuando la carrera termina, **Resultados** es donde se analiza todo con calma. Tiene varias **pestañas**; cada una responde a una pregunta distinta. Arriba siempre ves la **vuelta rápida de la carrera** (quién y en qué carril).
+Cuando la carrera termina, **Resultados** es donde se analiza todo con calma. Tiene varias **pestañas**; cada una responde a una pregunta distinta. Arriba siempre ves la **vuelta rápida de la carrera** (quién y en qué carril). Igual que en directo, pasa el ratón (o toca) el nombre de cualquier dato con subrayado punteado para ver qué significa.
 
 ### Resultados (la parrilla por carril)
 
@@ -254,6 +262,10 @@ Sirve para ver **en qué carriles rindes mejor o peor**, no solo tu número glob
 **Carreras de pasadas / repetir-carril.** Si el mismo carril se corre varias veces, cada carril se **desdobla por ocurrencia** (`1/2`, `2/2`…), para comparar tu 1ª pasada con la 2ª por el mismo sitio.
 
 ![img: st-ocurrencia.png]
+
+### Dispersión por carril
+
+La misma gráfica que la pestaña **Dispersión por carril** del directo, con la carrera completa: cada vuelta es un punto en la columna de su carril y la raya blanca, la mediana de sus vueltas limpias. Responde: *¿qué carril era el rápido? ¿En cuál fui más irregular?*
 
 ### Progresión (vuelta a vuelta)
 
@@ -277,7 +289,7 @@ Tu distancia al líder **a lo largo del tiempo** (puedes acotar el rango de mang
 
 ![img: st-gapgrid.png]
 
-La misma idea pero en **tabla**: filas = equipos, columnas = mangas, y cada celda las **vueltas de desventaja** al cierre de esa manga (0 = líder). El **borde dorado** avisa de que hubo **pit-stop** en esa manga. Debajo de cada «M{n}» se ve la **hora real** a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la **medianoche**, su cabecera se resalta en **dorado** para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap **entre ellos** (no solo contra el líder).
+La misma idea pero en **tabla**: filas = equipos, columnas = mangas, y cada celda las **vueltas de desventaja** al cierre de esa manga (0 = líder). El **borde dorado** avisa de que hubo **pit-stop** en esa manga. Debajo de cada «M{n}» se ve la **hora real** a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la **medianoche**, su cabecera se resalta en **dorado** para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap **entre ellos** (no solo contra el líder). Con el selector **Gap** cambias entre **al líder** y **al de delante**: las vueltas que te sacaba el que iba justo por delante al cierre de cada manga.
 
 ### Estadísticas avanzadas
 
@@ -343,6 +355,7 @@ El **gap** de esta tabla se lee **"a 2,8 v (35,5\")"**: la distancia en vueltas 
 - **Carril de salida** — el carril desde el que arrancaste; en la parrilla de resultados se marca con un recuadro azul.
 - **V/h** — en la pestaña Pilotos, vueltas por hora al volante: las vueltas del piloto entre su tiempo al volante. Sirve para comparar pilotos que condujeron tiempos distintos.
 - **Sin fichar** — en la pestaña Pilotos, la fila de cada equipo con las vueltas que no se pueden asignar a ningún piloto: mangas sin fichaje QR o vueltas anteriores al primer fichaje.
+- **Mediana** — el tiempo que queda en medio al ordenar las vueltas: la mitad son más rápidas y la otra mitad, más lentas. A diferencia de la media, una vuelta mala aislada no la mueve. Es la raya blanca de la gráfica de dispersión.
 
 ---
 

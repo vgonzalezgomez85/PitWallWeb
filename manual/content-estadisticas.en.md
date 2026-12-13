@@ -46,9 +46,9 @@ The old *Compact grid* no longer exists: if you had it selected (or open a link 
 
 ---
 
-## 2. Live-stats: the 3 tabs
+## 2. Live-stats: the tabs
 
-Live-stats is the statistics view. It has three tabs and each one answers a different question.
+Live-stats is the statistics view. It has five tabs and each one answers a different question. If you are not sure what a figure means, hover over its name (or tap it on your phone): the ones with a **dotted underline** show a short explanation.
 
 **Current heat.**
 
@@ -68,7 +68,15 @@ The estimated position **at the end of the race**, when everyone has completed a
 
 How each lane performs. Some lanes are faster than others. Here you see the differences between C1, C2, C3… Look at it to know if your current lane helps or penalizes you, and which lanes you have left to run.
 
-**Quick rule:** *Current heat* = the snapshot of now. *Projected* = how you finish. *Lane* = why your pace changes from heat to heat.
+**Gap by heat.**
+
+The laps each team or driver is behind the leader **at the end of every heat**, as a chart (one line per entrant, with the leader at 0 at the top) and as a **grid** (rows = entrants, columns = heats). It is the same as «Gap to leader» and «Gap (grid)» in Results, but while the race is running. Only **finished** heats count, and it updates when each one ends. In the grid you choose whether the gap is **to the leader** or **to the car ahead**, and you can tick 2 to 4 entrants to see the gap between them only. Look at it to know *in which heat* you gained or lost ground.
+
+**Lap scatter by lane.**
+
+Every lap of the race, including the heat in progress, each one as a **dot** in its lane's column: the higher, the slower. The **white bar** is the **median** of that lane's clean laps; below the chart you get each lane's median and lap count. A **low** cloud is a fast lane; a **tight** cloud, a consistent lane; loose dots at the top are laps with problems. If you pick your team or driver, your laps are shown in colour and everyone else's in grey: you see in which lane you beat the rest and in which you don't. **«Include offs and pit stops»** adds those laps (▲ off, ◆ pit stop). In very long races a **sample** of the laps is drawn (the chart says so); offs, pit stops and medians always use all of them.
+
+**Quick rule:** *Current heat* = the snapshot of now. *Projected* = how you finish. *Lane* = why your pace changes from heat to heat. *Gap by heat* = where ground was gained or lost. *Scatter* = which lane is faster and more consistent.
 
 ---
 
@@ -234,7 +242,7 @@ When two drivers have the same laps, the first thing that decides is **who cross
 
 ## 9. The Results view (after the race)
 
-When the race ends, **Results** is where everything is analyzed calmly. It has several **tabs**; each one answers a different question. At the top you always see the **fastest lap of the race** (who and on which lane).
+When the race ends, **Results** is where everything is analyzed calmly. It has several **tabs**; each one answers a different question. At the top you always see the **fastest lap of the race** (who and on which lane). As in the live view, hover over (or tap) the name of any figure with a dotted underline to see what it means.
 
 ### Results (the grid by lane)
 
@@ -252,6 +260,10 @@ It serves to see **which lanes you perform better or worse on**, not just your g
 **Passes / repeat-lane races.** If the same lane is run several times, each lane is **split by occurrence** (`1/2`, `2/2`…), to compare your 1st pass with the 2nd on the same spot.
 
 ![img: st-ocurrencia.png]
+
+### Lap scatter by lane
+
+The same chart as the live **Lap scatter by lane** tab, for the whole race: each lap is a dot in its lane's column and the white bar is the median of its clean laps. It answers: *which lane was the fast one? Where was I least consistent?*
 
 ### Progression (lap by lap)
 
@@ -275,7 +287,7 @@ Your distance to the leader **over time** (you can restrict the range of heats).
 
 ![img: st-gapgrid.png]
 
-The same idea but in a **table**: rows = teams, columns = heats, and each cell the **laps of disadvantage** at the close of that heat (0 = leader). The **gold border** warns that there was a **pit-stop** in that heat. Below each «M{n}» you'll see the **real time** that heat started (in your local time; hover to see the full date and time); if a heat crosses **midnight**, its header is highlighted in **gold** so you can spot it at a glance. You can pick 2–4 teams to see the gap **between them** (not just against the leader).
+The same idea but in a **table**: rows = teams, columns = heats, and each cell the **laps of disadvantage** at the close of that heat (0 = leader). The **gold border** warns that there was a **pit-stop** in that heat. Below each «M{n}» you'll see the **real time** that heat started (in your local time; hover to see the full date and time); if a heat crosses **midnight**, its header is highlighted in **gold** so you can spot it at a glance. You can pick 2–4 teams to see the gap **between them** (not just against the leader). With the **Gap** selector you switch between **to the leader** and **to the car ahead**: the laps the car just in front had on you at the end of each heat.
 
 ### Advanced statistics
 
@@ -341,6 +353,7 @@ The **gap** in this table reads **"a 2,8 v (35,5\")"**: the distance in laps **w
 - **Starting lane** — the lane you started from; in the results grid it's marked with a blue box.
 - **L/h** — in the Drivers tab, laps per hour of driving: the driver's laps divided by their driving time. Used to compare drivers who drove for different amounts of time.
 - **Not checked in** — in the Drivers tab, each team's row with the laps that can't be assigned to any driver: heats without QR check-in or laps before the first check-in.
+- **Median** — the time in the middle when you sort the laps: half are faster and the other half slower. Unlike the average, a single bad lap does not move it. It is the white bar in the scatter chart.
 
 ---
 

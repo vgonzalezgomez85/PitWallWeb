@@ -64,7 +64,7 @@
     <div class="toc-ttl">Contingut</div>
     <ol>
       <li><a href="#directo">La pantalla en directe</a></li>
-      <li><a href="#pestanas">Les 3 pestanyes</a></li>
+      <li><a href="#pestanas">Les pestanyes</a></li>
       <li><a href="#panel">El teu panell</a></li>
       <li><a href="#lap">PitWall Lap: la teva cursa al mòbil</a></li>
       <li><a href="#pole">Pole en directe</a></li>
@@ -125,8 +125,8 @@
 
     <section id="pestanas">
       <div class="num">// 02</div>
-      <h2>Live-stats: les 3 pestanyes</h2>
-      <p>Live-stats és la vista d’estadístiques. Té tres pestanyes i cadascuna respon a una pregunta diferent.</p>
+      <h2>Live-stats: les pestanyes</h2>
+      <p>Live-stats és la vista d’estadístiques. Té cinc pestanyes i cadascuna respon a una pregunta diferent. Si no saps què és una dada, passa el ratolí per sobre del seu nom (o toca’l al mòbil): les que porten un <b>subratllat de punts</b> mostren una explicació breu.</p>
 
       <h3>Mànega actual</h3>
       <figure class="shot">
@@ -152,9 +152,15 @@
       </figure>
       <p>Què rendeix cada carril. Uns carrils són més ràpids que d’altres. Aquí veus les diferències entre C1, C2, C3… Mira-ho per saber si el teu carril actual t’ajuda o et penalitza, i quins carrils et queden per rodar.</p>
 
+      <h3>Gap per mànega</h3>
+      <p>Les voltes que cada equip o pilot porta per darrere del líder <b>en acabar cada mànega</b>, en un gràfic (una línia per participant, amb el líder a 0 a dalt) i en una <b>graella</b> (files = participants, columnes = mànegues). És el mateix que «Gap al líder» i «Gap (graella)» de Resultats, però mentre es corre. Només compten les mànegues <b>acabades</b>, i s’actualitza en acabar cadascuna. A la graella tries si el gap és <b>al líder</b> o <b>al del davant</b>, i pots marcar de 2 a 4 participants per veure el gap només entre ells. Mira-ho per saber <i>a quina mànega</i> vas guanyar o perdre terreny.</p>
+
+      <h3>Dispersió per carril</h3>
+      <p>Totes les voltes de la cursa, també les de la mànega en curs, cadascuna com un <b>punt</b> a la columna del seu carril: com més amunt, més lenta. La <b>ratlla blanca</b> és la <b>mediana</b> de les voltes netes d’aquell carril; sota el gràfic surt la de cada carril amb el seu nombre de voltes. Un núvol <b>baix</b> és un carril ràpid; un núvol <b>atapeït</b>, un carril regular; els punts solts a dalt són voltes amb problemes. Si tries el teu equip o pilot, les teves voltes surten en color i les de la resta en gris: veus a quin carril vas millor que els altres i a quin pitjor. Amb <b>«Con salidas y pit-stops»</b> s’hi afegeixen aquestes voltes (▲ sortida, ◆ pit-stop). En curses molt llargues es dibuixa una <b>mostra</b> de les voltes (el gràfic ho avisa); les sortides, els pits i les medianes fan servir sempre totes les voltes.</p>
+
       <div class="summary">
         <div class="tag">Regla ràpida</div>
-        <p><b>Mànega actual</b> = la foto d’ara. <b>Projectada</b> = com acabes. <b>Carril</b> = per què el teu ritme canvia de mànega a mànega.</p>
+        <p><b>Mànega actual</b> = la foto d’ara. <b>Projectada</b> = com acabes. <b>Carril</b> = per què el teu ritme canvia de mànega a mànega. <b>Gap per mànega</b> = on es va guanyar o perdre terreny. <b>Dispersió</b> = quin carril és més ràpid i més regular.</p>
       </div>
     </section>
 
@@ -335,7 +341,7 @@
     <section id="resultados">
       <div class="num">// 09</div>
       <h2>La vista de Resultats (després de la cursa)</h2>
-      <p>Quan la cursa acaba, <b>Resultados</b> és on s’analitza tot amb calma. Té diverses <b>pestanyes</b>; cadascuna respon a una pregunta diferent. A dalt sempre veus la <b>volta ràpida de la cursa</b> (qui i en quin carril).</p>
+      <p>Quan la cursa acaba, <b>Resultados</b> és on s’analitza tot amb calma. Té diverses <b>pestanyes</b>; cadascuna respon a una pregunta diferent. A dalt sempre veus la <b>volta ràpida de la cursa</b> (qui i en quin carril). Igual que en directe, passa el ratolí per sobre (o toca) el nom de qualsevol dada amb subratllat de punts per veure què vol dir.</p>
 
       <h3>Resultats (la graella per carril)</h3>
       <figure class="shot">
@@ -358,6 +364,9 @@
         <img src="manual/img/st-ocurrencia.png" loading="lazy" alt="Resultats, comparativa desdoblada per ocurrència de carril">
         <figcaption>Cada carril desdoblat per ocurrència (1/2, 2/2…) en curses de passades.</figcaption>
       </figure>
+
+      <h3>Dispersió per carril</h3>
+      <p>El mateix gràfic que la pestanya <b>Dispersió per carril</b> del directe, amb la cursa completa: cada volta és un punt a la columna del seu carril i la ratlla blanca, la mediana de les seves voltes netes. Respon: <i>quin carril era el ràpid? A quin vaig ser més irregular?</i></p>
 
       <h3>Progressió (volta a volta)</h3>
       <figure class="shot">
@@ -389,7 +398,7 @@
         <img src="manual/img/st-gapgrid.png" loading="lazy" alt="Resultats, graella de gap per mànega">
         <figcaption>El gap en taula: files equips, columnes mànegues, i les voltes de desavantatge per cel·la.</figcaption>
       </figure>
-      <p>La mateixa idea però en <b>taula</b>: files = equips, columnes = mànegues, i cada cel·la les <b>voltes de desavantatge</b> al tancament d’aquesta mànega (0 = líder). La <b>vora daurada</b> avisa que hi va haver <b>pit-stop</b> en aquesta mànega. A sota de cada «M{n}» es veu l’ <b>hora real</b> a què va arrencar aquesta mànega (en la teva hora local; passa el ratolí per veure data i hora completes); si una mànega creua la <b>mitjanit</b>, la seva capçalera es ressalta en <b>daurat</b> per veure-ho d’un cop d’ull. Pots triar 2–4 equips per veure el gap <b>entre ells</b> (no només contra el líder).</p>
+      <p>La mateixa idea però en <b>taula</b>: files = equips, columnes = mànegues, i cada cel·la les <b>voltes de desavantatge</b> al tancament d’aquesta mànega (0 = líder). La <b>vora daurada</b> avisa que hi va haver <b>pit-stop</b> en aquesta mànega. A sota de cada «M{n}» es veu l’ <b>hora real</b> a què va arrencar aquesta mànega (en la teva hora local; passa el ratolí per veure data i hora completes); si una mànega creua la <b>mitjanit</b>, la seva capçalera es ressalta en <b>daurat</b> per veure-ho d’un cop d’ull. Pots triar 2–4 equips per veure el gap <b>entre ells</b> (no només contra el líder). Amb el selector <b>Gap</b> canvies entre <b>al líder</b> i <b>al del davant</b>: les voltes que et treia el que anava just per davant al tancament de cada mànega.</p>
 
       <h3>Estadístiques avançades</h3>
       <figure class="shot">
@@ -469,6 +478,7 @@
         <li><b>Carril de sortida</b> — el carril des del qual vas arrencar; a la graella de resultats es marca amb un requadre blau.</li>
         <li><b>V/h</b> — a la pestanya Pilots, voltes per hora al volant: les voltes del pilot entre el seu temps al volant. Serveix per comparar pilots que van conduir temps diferents.</li>
         <li><b>Sin fichar</b> — a la pestanya Pilots, la fila de cada equip amb les voltes que no es poden assignar a cap pilot: mànegues sense fitxatge QR o voltes anteriors al primer fitxatge.</li>
+        <li><b>Mediana</b> — el temps que queda al mig en ordenar les voltes: la meitat són més ràpides i l’altra meitat, més lentes. A diferència de la mitjana, una volta dolenta aïllada no la mou. És la ratlla blanca del gràfic de dispersió.</li>
       </ul>
     </section>
 

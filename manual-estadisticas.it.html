@@ -64,7 +64,7 @@
     <div class="toc-ttl">Contenuti</div>
     <ol>
       <li><a href="#directo">La schermata in diretta</a></li>
-      <li><a href="#pestanas">Le 3 schede</a></li>
+      <li><a href="#pestanas">Le schede</a></li>
       <li><a href="#panel">Il tuo pannello</a></li>
       <li><a href="#lap">PitWall Lap: la tua gara sul cellulare</a></li>
       <li><a href="#pole">Pole in diretta</a></li>
@@ -125,8 +125,8 @@
 
     <section id="pestanas">
       <div class="num">// 02</div>
-      <h2>Live-stats: le 3 schede</h2>
-      <p>Live-stats è la vista delle statistiche. Ha tre schede e ognuna risponde a una domanda diversa.</p>
+      <h2>Live-stats: le schede</h2>
+      <p>Live-stats è la vista delle statistiche. Ha cinque schede e ognuna risponde a una domanda diversa. Se non sai cos'è un dato, passa il mouse sopra il suo nome (o toccalo sul telefono): quelli con una <b>sottolineatura a puntini</b> mostrano una breve spiegazione.</p>
 
       <h3>Manche attuale</h3>
       <figure class="shot">
@@ -152,9 +152,15 @@
       </figure>
       <p>Quanto rende ogni corsia. Alcune corsie sono più veloci di altre. Qui vedi le differenze tra C1, C2, C3… Guardala per sapere se la tua corsia attuale ti aiuta o ti penalizza, e quali corsie ti restano da girare.</p>
 
+      <h3>Distacco per manche</h3>
+      <p>I giri che ogni squadra o pilota ha di ritardo sul leader <b>alla fine di ogni manche</b>, in un grafico (una linea per partecipante, con il leader a 0 in alto) e in una <b>griglia</b> (righe = partecipanti, colonne = manche). È lo stesso di «Distacco dal leader» e «Distacco (griglia)» in Risultati, ma durante la gara. Contano solo le manche <b>finite</b>, e si aggiorna alla fine di ognuna. Nella griglia scegli se il distacco è <b>dal leader</b> o <b>da chi ti precede</b>, e puoi selezionare da 2 a 4 partecipanti per vedere il distacco solo tra loro. Guardalo per sapere <i>in quale manche</i> hai guadagnato o perso terreno.</p>
+
+      <h3>Dispersione per corsia</h3>
+      <p>Tutti i giri della gara, anche quelli della manche in corso, ognuno come un <b>punto</b> nella colonna della sua corsia: più è in alto, più è lento. La <b>barra bianca</b> è la <b>mediana</b> dei giri puliti di quella corsia; sotto il grafico compare quella di ogni corsia con il numero di giri. Una nuvola <b>bassa</b> è una corsia veloce; una nuvola <b>compatta</b>, una corsia regolare; i punti isolati in alto sono giri con problemi. Se scegli la tua squadra o il tuo pilota, i tuoi giri sono a colori e quelli degli altri in grigio: vedi in quale corsia vai meglio degli altri e in quale peggio. Con <b>«Con uscite e pit-stop»</b> si aggiungono quei giri (▲ uscita, ◆ pit-stop). Nelle gare molto lunghe si disegna un <b>campione</b> dei giri (il grafico lo segnala); uscite, pit-stop e mediane usano sempre tutti i giri.</p>
+
       <div class="summary">
         <div class="tag">Regola rapida</div>
-        <p><b>Manche attuale</b> = la foto di adesso. <b>Proiettata</b> = come finisci. <b>Corsia</b> = perché il tuo ritmo cambia da manche a manche.</p>
+        <p><b>Manche attuale</b> = la foto di adesso. <b>Proiettata</b> = come finisci. <b>Corsia</b> = perché il tuo ritmo cambia da manche a manche. <b>Distacco per manche</b> = dove si è guadagnato o perso terreno. <b>Dispersione</b> = quale corsia è più veloce e più regolare.</p>
       </div>
     </section>
 
@@ -335,7 +341,7 @@
     <section id="resultados">
       <div class="num">// 09</div>
       <h2>La vista Risultati (dopo la gara)</h2>
-      <p>Quando la gara termina, <b>Risultati ("Resultados")</b> è dove si analizza tutto con calma. Ha varie <b>schede</b>; ognuna risponde a una domanda diversa. In alto vedi sempre il <b>giro veloce della gara</b> (chi e su quale corsia).</p>
+      <p>Quando la gara termina, <b>Risultati ("Resultados")</b> è dove si analizza tutto con calma. Ha varie <b>schede</b>; ognuna risponde a una domanda diversa. In alto vedi sempre il <b>giro veloce della gara</b> (chi e su quale corsia). Come in diretta, passa il mouse sopra (o tocca) il nome di qualsiasi dato sottolineato a puntini per vedere cosa significa.</p>
 
       <h3>Risultati (la griglia per corsia)</h3>
       <figure class="shot">
@@ -358,6 +364,9 @@
         <img src="manual/img/st-ocurrencia.png" loading="lazy" alt="Risultati, comparativa sdoppiata per occorrenza di corsia">
         <figcaption>Ogni corsia sdoppiata per occorrenza (1/2, 2/2…) nelle gare di passate.</figcaption>
       </figure>
+
+      <h3>Dispersione per corsia</h3>
+      <p>Lo stesso grafico della scheda <b>Dispersione per corsia</b> della diretta, per tutta la gara: ogni giro è un punto nella colonna della sua corsia e la barra bianca è la mediana dei suoi giri puliti. Risponde a: <i>quale corsia era quella veloce? In quale sono stato meno regolare?</i></p>
 
       <h3>Progressione (giro per giro)</h3>
       <figure class="shot">
@@ -389,7 +398,7 @@
         <img src="manual/img/st-gapgrid.png" loading="lazy" alt="Risultati, griglia di gap per manche">
         <figcaption>Il gap in tabella: righe squadre, colonne manche, e i giri di svantaggio per cella.</figcaption>
       </figure>
-      <p>La stessa idea ma in <b>tabella</b>: righe = squadre, colonne = manche, e ogni cella i <b>giri di svantaggio</b> alla chiusura di quella manche (0 = leader). Il <b>bordo dorato</b> avvisa che c'è stato un <b>pit-stop</b> in quella manche. Sotto ogni «M{n}» compare l'<b>ora reale</b> in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la <b>mezzanotte</b>, la sua intestazione viene evidenziata in <b>dorato</b> per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap <b>tra di loro</b> (non solo contro il leader).</p>
+      <p>La stessa idea ma in <b>tabella</b>: righe = squadre, colonne = manche, e ogni cella i <b>giri di svantaggio</b> alla chiusura di quella manche (0 = leader). Il <b>bordo dorato</b> avvisa che c'è stato un <b>pit-stop</b> in quella manche. Sotto ogni «M{n}» compare l'<b>ora reale</b> in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la <b>mezzanotte</b>, la sua intestazione viene evidenziata in <b>dorato</b> per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap <b>tra di loro</b> (non solo contro il leader). Con il selettore <b>Distacco</b> passi da <b>dal leader</b> a <b>da chi ti precede</b>: i giri di vantaggio che aveva su di te chi ti stava subito davanti alla chiusura di ogni manche.</p>
 
       <h3>Statistiche avanzate</h3>
       <figure class="shot">
@@ -469,6 +478,7 @@
         <li><b>Corsia di partenza</b> — la corsia da cui sei partito; nella griglia dei risultati è segnata con un riquadro blu.</li>
         <li><b>V/h</b> — nella scheda Piloti, giri per ora di guida: i giri del pilota divisi per il suo tempo alla guida. Serve a confrontare piloti che hanno guidato per tempi diversi.</li>
         <li><b>Sin fichar (senza check-in)</b> — nella scheda Piloti, la riga di ogni squadra con i giri che non si possono assegnare a nessun pilota: manche senza check-in QR o giri precedenti al primo check-in.</li>
+        <li><b>Mediana</b> — il tempo che sta nel mezzo quando ordini i giri: metà sono più veloci e l'altra metà più lenti. A differenza della media, un singolo giro storto non la sposta. È la barra bianca del grafico di dispersione.</li>
       </ul>
     </section>
 
