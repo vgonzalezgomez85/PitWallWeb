@@ -76,6 +76,8 @@ Les tours de retard de chaque équipe ou pilote sur le leader **à la fin de cha
 
 Tous les tours de la course, y compris ceux de la manche en cours, chacun sous forme de **point** dans la colonne de sa voie : plus il est haut, plus il est lent. La **barre blanche** est la **médiane** des tours propres de cette voie ; sous le graphique s'affichent celle de chaque voie et son nombre de tours. Un nuage **bas** = une voie rapide ; un nuage **serré** = une voie régulière ; les points isolés en haut sont des tours à problème. Si tu choisis ton équipe ou ton pilote, tes tours sont en couleur et ceux des autres en gris : tu vois dans quelle voie tu fais mieux que les autres et dans laquelle moins bien. Avec **« Avec sorties et arrêts aux stands »**, ces tours s'ajoutent (▲ sortie, ◆ arrêt). Dans les courses très longues, un **échantillon** des tours est dessiné (le graphique le signale) ; les sorties, les arrêts et les médianes utilisent toujours tous les tours.
 
+**Comparer avec** : avec ton équipe ou pilote choisi, ajoute jusqu'à 3 rivaux. Chacun apparaît dans sa couleur et dans sa bande à l'intérieur de chaque voie, avec sa barre de médiane, et un tableau en dessous donne la médiane de chacun par voie, ses tours et l'écart avec le premier (en vert s'il est plus rapide, en rouge s'il est plus lent). Avec **Voie** tu n'en vois qu'une, en plus grand. Et si la course fait repasser par les voies (une endurance avec plusieurs tours de rotation), **« Passages séparés »** découpe chaque voie en 1er passage, 2e… et le tableau indique dans quelle manche a eu lieu chacun : tu vois si la voie ou la voiture se sont améliorées ou dégradées au fil de la course. Avec tous les passages ensemble, on peut obtenir un double nuage trompeur.
+
 **Règle rapide :** *Manche actuelle* = la photo de l'instant. *Projeté* = comment tu finis. *Voie* = pourquoi ton rythme change de manche en manche. *Écart par manche* = où le terrain s'est gagné ou perdu. *Dispersion* = quelle voie est la plus rapide et la plus régulière.
 
 ---
@@ -263,7 +265,7 @@ Il sert à voir **sur quelles voies tu rends le mieux ou le moins bien**, pas se
 
 ### Dispersion par voie
 
-Le même graphique que l'onglet **Dispersion par voie** du direct, pour toute la course : chaque tour est un point dans la colonne de sa voie et la barre blanche, la médiane de ses tours propres. Il répond à : *quelle voie était la rapide ? Dans laquelle ai-je été le moins régulier ?*
+Le même graphique que l'onglet **Dispersion par voie** du direct, pour toute la course : chaque tour est un point dans la colonne de sa voie et la barre blanche, la médiane de ses tours propres. Il répond à : *quelle voie était la rapide ? Dans laquelle ai-je été le moins régulier ?* Ici aussi tu peux comparer avec jusqu'à 3 rivaux, voir une seule voie et séparer les passages.
 
 ### Progression (tour par tour)
 

@@ -76,6 +76,8 @@ I giri che ogni squadra o pilota ha di ritardo sul leader **alla fine di ogni ma
 
 Tutti i giri della gara, anche quelli della manche in corso, ognuno come un **punto** nella colonna della sua corsia: più è in alto, più è lento. La **barra bianca** è la **mediana** dei giri puliti di quella corsia; sotto il grafico compare quella di ogni corsia con il numero di giri. Una nuvola **bassa** è una corsia veloce; una nuvola **compatta**, una corsia regolare; i punti isolati in alto sono giri con problemi. Se scegli la tua squadra o il tuo pilota, i tuoi giri sono a colori e quelli degli altri in grigio: vedi in quale corsia vai meglio degli altri e in quale peggio. Con **«Con uscite e pit-stop»** si aggiungono quei giri (▲ uscita, ◆ pit-stop). Nelle gare molto lunghe si disegna un **campione** dei giri (il grafico lo segnala); uscite, pit-stop e mediane usano sempre tutti i giri.
 
+**Confronta con**: con la tua squadra o pilota scelto, aggiungi fino a 3 rivali. Ognuno appare nel suo colore e nella sua fascia dentro ogni corsia, con la sua barra di mediana, e sotto una tabella dà la mediana di ognuno per corsia, i suoi giri e la differenza con il primo (in verde se è più veloce, in rosso se è più lento). Con **Corsia** ne vedi una sola, più grande. E se nella gara si ripete la corsia (un endurance con più giri di rotazione), **«Passaggi separati»** divide ogni corsia nel 1° passaggio, nel 2°… e la tabella dice in quale manche è stato ognuno: vedi se la corsia o la macchina sono migliorate o peggiorate nel corso della gara. Con tutti i passaggi insieme può uscire una nuvola doppia che inganna.
+
 **Regola rapida:** *Manche attuale* = la foto di adesso. *Proiettata* = come finisci. *Corsia* = perché il tuo ritmo cambia da manche a manche. *Distacco per manche* = dove si è guadagnato o perso terreno. *Dispersione* = quale corsia è più veloce e più regolare.
 
 ---
@@ -263,7 +265,7 @@ Serve a vedere **su quali corsie rendi meglio o peggio**, non solo il tuo numero
 
 ### Dispersione per corsia
 
-Lo stesso grafico della scheda **Dispersione per corsia** della diretta, per tutta la gara: ogni giro è un punto nella colonna della sua corsia e la barra bianca è la mediana dei suoi giri puliti. Risponde a: *quale corsia era quella veloce? In quale sono stato meno regolare?*
+Lo stesso grafico della scheda **Dispersione per corsia** della diretta, per tutta la gara: ogni giro è un punto nella colonna della sua corsia e la barra bianca è la mediana dei suoi giri puliti. Risponde a: *quale corsia era quella veloce? In quale sono stato meno regolare?* Anche qui puoi confrontare con fino a 3 rivali, vedere una sola corsia e separare i passaggi.
 
 ### Progressione (giro per giro)
 

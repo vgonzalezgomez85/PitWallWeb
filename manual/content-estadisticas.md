@@ -76,6 +76,8 @@ Las vueltas que cada equipo o piloto lleva por detrás del líder **al terminar 
 
 Todas las vueltas de la carrera, también las de la manga en curso, cada una como un **punto** en la columna de su carril: cuanto más arriba, más lenta. La **raya blanca** es la **mediana** de las vueltas limpias de ese carril; debajo de la gráfica sale la de cada carril con su número de vueltas. Una nube **baja** es un carril rápido; una nube **apretada**, un carril regular; los puntos sueltos por arriba son vueltas con problemas. Si eliges tu equipo o piloto, tus vueltas salen en color y las del resto en gris: ves en qué carril vas mejor que los demás y en cuál peor. Con **«Con salidas y pit-stops»** se añaden esas vueltas (▲ salida, ◆ pit-stop). En carreras muy largas se pinta una **muestra** de las vueltas (la gráfica lo avisa); las salidas, los pits y las medianas usan siempre todas.
 
+**Comparar con**: con tu equipo o piloto elegido, añade hasta 3 rivales. Cada uno sale en su color y en su franja dentro de cada carril, con su raya de mediana, y debajo una tabla da la mediana de cada uno por carril, sus vueltas y la diferencia con el primero (en verde si es más rápido, en rojo si es más lento). Con **Carril** ves uno solo, más grande. Y si en la carrera se repite carril (una resistencia con varias vueltas de rotación), **«Pases por separado»** parte cada carril en su 1.er pase, 2.º… y la tabla dice en qué manga fue cada uno: ves si el carril o el coche fueron a mejor o a peor a lo largo de la carrera. Con todos los pases juntos puede salir una nube doble que despista.
+
 **Regla rápida:** *Manga actual* = la foto de ahora. *Proyectada* = cómo acabas. *Carril* = por qué tu ritmo cambia de manga a manga. *Gap por manga* = dónde se ganó o se perdió terreno. *Dispersión* = qué carril es más rápido y más regular.
 
 ---
@@ -265,7 +267,7 @@ Sirve para ver **en qué carriles rindes mejor o peor**, no solo tu número glob
 
 ### Dispersión por carril
 
-La misma gráfica que la pestaña **Dispersión por carril** del directo, con la carrera completa: cada vuelta es un punto en la columna de su carril y la raya blanca, la mediana de sus vueltas limpias. Responde: *¿qué carril era el rápido? ¿En cuál fui más irregular?*
+La misma gráfica que la pestaña **Dispersión por carril** del directo, con la carrera completa: cada vuelta es un punto en la columna de su carril y la raya blanca, la mediana de sus vueltas limpias. Responde: *¿qué carril era el rápido? ¿En cuál fui más irregular?* Aquí también puedes comparar con hasta 3 rivales, ver un solo carril y separar los pases.
 
 ### Progresión (vuelta a vuelta)
 

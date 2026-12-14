@@ -76,6 +76,8 @@ The laps each team or driver is behind the leader **at the end of every heat**, 
 
 Every lap of the race, including the heat in progress, each one as a **dot** in its lane's column: the higher, the slower. The **white bar** is the **median** of that lane's clean laps; below the chart you get each lane's median and lap count. A **low** cloud is a fast lane; a **tight** cloud, a consistent lane; loose dots at the top are laps with problems. If you pick your team or driver, your laps are shown in colour and everyone else's in grey: you see in which lane you beat the rest and in which you don't. **«Include offs and pit stops»** adds those laps (▲ off, ◆ pit stop). In very long races a **sample** of the laps is drawn (the chart says so); offs, pit stops and medians always use all of them.
 
+**Compare with**: with your team or driver picked, add up to 3 rivals. Each one gets its own colour and band within every lane, with its median bar, and a table below gives each one's median per lane, their laps and the gap to the first one (green if faster, red if slower). With **Lane** you see just one, bigger. And if lanes repeat in the race (an endurance with several rotation rounds), **«Passes separately»** splits each lane into its 1st pass, 2nd… and the table says which heat each one was: you see whether the lane or the car got better or worse over the race. With all passes together you can get a double cloud that misleads.
+
 **Quick rule:** *Current heat* = the snapshot of now. *Projected* = how you finish. *Lane* = why your pace changes from heat to heat. *Gap by heat* = where ground was gained or lost. *Scatter* = which lane is faster and more consistent.
 
 ---
@@ -263,7 +265,7 @@ It serves to see **which lanes you perform better or worse on**, not just your g
 
 ### Lap scatter by lane
 
-The same chart as the live **Lap scatter by lane** tab, for the whole race: each lap is a dot in its lane's column and the white bar is the median of its clean laps. It answers: *which lane was the fast one? Where was I least consistent?*
+The same chart as the live **Lap scatter by lane** tab, for the whole race: each lap is a dot in its lane's column and the white bar is the median of its clean laps. It answers: *which lane was the fast one? Where was I least consistent?* Here too you can compare with up to 3 rivals, see a single lane and split the passes.
 
 ### Progression (lap by lap)
 
