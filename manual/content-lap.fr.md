@@ -162,8 +162,10 @@ Le **détail** contient le **classement** de la séance (gagne celui qui cumule 
 
 *Résultats* réunit, par date, deux sortes de choses :
 
-- **Courses terminées dans PitWall** : l'app enregistre le dossier de résultats à la fin de la course, donc tu le vois hors ligne. Si le serveur répond, apparaissent aussi celles que tu n'as pas suivies en direct (marquées **☁ sur le serveur**). Dans chacune tu as le classement et l'**Excel comparatif** à ouvrir ou partager.
+- **Courses terminées dans PitWall** : l'app enregistre le dossier de résultats à la fin de la course, donc tu le vois hors ligne. Si le serveur répond, apparaissent aussi celles que tu n'as pas suivies en direct (marquées **☁ sur le serveur**). Dans chacune tu as le classement, **Voir les résultats**, l'**Excel comparatif** à ouvrir ou partager et, si tu l'as suivie avec ton équipe ou pilote choisi, **Voir le suivi**.
 - **Tes fichiers** : appuie sur **＋ Ajouter** et choisis **Fichier (Excel ou PDF)**, **Photo de la photothèque** ou **Prendre une photo**. Utile pour garder le classement d'une course d'un autre club, une feuille de temps papier ou un PDF du règlement.
+
+**Voir les résultats** ouvre la page de résultats de PitWall Manager, la même que « Exporter pour GitHub » : classement, résultats par voie, graphiques, écarts et statistiques. Elle est enregistrée sur le téléphone, donc elle s'affiche **hors ligne**. Elle se télécharge toute seule à la fin de la course, avec l'Excel et le suivi ; si elle n'y était pas, l'app la cherche comme l'Excel, sur le serveur de la course ou sur le PitWall du réseau. **Tourne le téléphone** pour la voir en paysage : les tableaux et les graphiques tiennent mieux, et en sortant l'app revient en portrait. Il faut **PitWall Manager 1.77.0** ou plus récent.
 
 ![shot: lap-13-archivo.png | PitWall Lap · Fichier de résultats | Détail d'un fichier personnel | Un de tes fichiers : on le renomme, on l'ouvre ou le partage, et on le supprime. Les photos s'affichent à l'écran.]
 

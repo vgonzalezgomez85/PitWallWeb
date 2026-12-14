@@ -162,8 +162,10 @@ El **detalle** tiene la **clasificación** de la sesión (gana quien más vuelta
 
 *Resultados* junta, ordenado por fecha, dos tipos de cosas:
 
-- **Carreras terminadas en PitWall**: la app guarda el dossier de resultados al acabar la carrera, así que lo ves sin conexión. Si el servidor responde, también aparecen las que no seguiste en directo (marcadas **☁ en servidor**). Dentro de cada una tienes clasificación y el **Excel comparativa** para abrirlo o compartirlo.
+- **Carreras terminadas en PitWall**: la app guarda el dossier de resultados al acabar la carrera, así que lo ves sin conexión. Si el servidor responde, también aparecen las que no seguiste en directo (marcadas **☁ en servidor**). Dentro de cada una tienes la clasificación, **Ver resultados**, el **Excel comparativa** para abrirlo o compartirlo y, si la seguiste con tu equipo o piloto elegido, **Ver seguimiento**.
 - **Tus archivos**: pulsa **＋ Añadir** y elige **Archivo (Excel o PDF)**, **Foto de la galería** o **Hacer una foto**. Sirve para guardar la clasificación de una carrera de otro club, una hoja de tiempos en papel o un PDF del reglamento.
+
+**Ver resultados** abre la página de resultados de PitWall Manager, la misma de «Exportar para GitHub»: clasificación, resultados por carril, gráficas, gaps y estadísticas. Está guardada en el móvil, así que se ve **sin conexión**. Se descarga sola al terminar la carrera, junto con el Excel y el seguimiento; si no estaba, la app la busca como el Excel, en el servidor de la carrera o en el PitWall de la red. **Gira el móvil** para verla en horizontal: caben mejor las tablas y las gráficas, y al salir la app vuelve a vertical. Hace falta **PitWall Manager 1.77.0** o posterior.
 
 ![shot: lap-13-archivo.png | PitWall Lap · Archivo de resultados | Detalle de un archivo propio | Un archivo propio: se renombra, se abre o comparte, y se borra. Las fotos se ven en pantalla.]
 

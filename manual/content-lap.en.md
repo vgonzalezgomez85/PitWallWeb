@@ -162,8 +162,10 @@ The **detail** has the session **standings** (whoever adds up the most laps acro
 
 *Results* puts together, by date, two kinds of things:
 
-- **Races finished in PitWall**: the app saves the results dossier when the race ends, so you can see it offline. If the server responds, the ones you didn't follow live also appear (marked **☁ on server**). Inside each you have the standings and the **comparison Excel** to open or share.
+- **Races finished in PitWall**: the app saves the results dossier when the race ends, so you can see it offline. If the server responds, the ones you didn't follow live also appear (marked **☁ on server**). Inside each you have the standings, **View results**, the **comparison Excel** to open or share and, if you followed it with your chosen team or driver, **View tracking**.
 - **Your files**: tap **＋ Add** and choose **File (Excel or PDF)**, **Photo from library** or **Take a photo**. Use it to keep the standings of another club's race, a paper time sheet or a PDF of the rules.
+
+**View results** opens the PitWall Manager results page, the same one as «Export for GitHub»: standings, results by lane, charts, gaps and statistics. It is saved on the phone, so it works **offline**. It downloads by itself when the race ends, along with the Excel and the tracking; if it wasn't there, the app looks for it like the Excel, on the race's server or on the PitWall in the network. **Turn the phone** to see it in landscape: tables and charts fit better, and when you leave the app goes back to portrait. It needs **PitWall Manager 1.77.0** or later.
 
 ![shot: lap-13-archivo.png | PitWall Lap · Results file | Detail of your own file | One of your files: rename it, open or share it, and delete it. Photos are shown on screen.]
 
