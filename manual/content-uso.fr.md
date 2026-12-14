@@ -472,7 +472,7 @@ Choisis la modalité, attribue les voies et appuie sur *Commencer (« Empezar »
 - le **dernier tour** et son écart avec le meilleur ;
 - la ligne **Meilleur / Moyenne / Record** ;
 - les **10 derniers tours** (le plus récent en haut) ou, si tu le choisis dans **Réglages → Préférences → « Historique des tours en entraînement »** (« Historial de vueltas en entrenos »), les **10 meilleurs**, du meilleur au moins bon ; en grand et chacun précédé de son numéro de tour (avec un entraînement déjà ouvert, le changement se voit en rechargeant) ;
-- un **graphique de rythme** avec les lignes du meilleur tour et de la moyenne : en survolant (ou en touchant) un point, tu vois le numéro du tour, son temps et son écart avec le meilleur.
+- un **graphique de rythme** avec les lignes du meilleur tour et de la moyenne : en survolant (ou en touchant) un point, tu vois le numéro du tour, son temps et son écart avec le meilleur. L’échelle s’ajuste à tes tours normaux : un tour beaucoup plus lent (une sortie, un changement de voiture) tombe en bas avec une marque rouge ▼ au lieu d’écraser le reste, et tu vois ainsi les dixièmes que tu gagnes ou perds à chaque tour. La ligne de moyenne est celle des tours normaux.
 
 ![img: 41-training-free.png]
 

@@ -473,7 +473,7 @@ Choose the mode, assign the lanes and press **Start**. Live timing works the sam
 - the **last lap** and its gap to the best;
 - the **Best / Average / Record** row;
 - the **last 10 laps** (newest on top) or, if you choose it in **Settings → Preferences → "Practice lap history"**, the **best 10**, best first; in large type and each with its lap number in front (with a practice already open, the change shows after reloading);
-- a **pace chart** with best-lap and average lines: hover (or tap) a point to see the lap number, its time and how far it is from the best.
+- a **pace chart** with best-lap and average lines: hover (or tap) a point to see the lap number, its time and how far it is from the best. The scale fits your normal laps: a much slower lap (an off, a car change) drops to the bottom with a red ▼ mark instead of flattening the rest, so you can see the tenths you gain or lose each lap. The average line is that of the normal laps.
 
 ![img: 41-training-free.png]
 

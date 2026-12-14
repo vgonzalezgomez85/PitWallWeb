@@ -472,7 +472,7 @@ Scegli la modalità, assegna le corsie e premi **Inizia (“Empezar”)**. Il cr
 - l'**ultimo giro** e il suo distacco dal migliore;
 - la riga **Migliore / Media / Record**;
 - gli **ultimi 10 giri** (il più recente in alto) oppure, se lo scegli in **Impostazioni → Preferenze → «Storico dei giri negli allenamenti»** («Historial de vueltas en entrenos»), i **10 migliori**, dal migliore al peggiore; in grande e ciascuno preceduto dal suo numero di giro (con un allenamento già aperto, la modifica si vede ricaricando);
-- un **grafico del ritmo** con le linee del miglior giro e della media: passando il mouse (o il dito) su un punto vedi il numero del giro, il suo tempo e quanto si discosta dal migliore.
+- un **grafico del ritmo** con le linee del miglior giro e della media: passando il mouse (o il dito) su un punto vedi il numero del giro, il suo tempo e quanto si discosta dal migliore. La scala si adatta ai tuoi giri normali: un giro molto più lento (un’uscita, un cambio di macchina) finisce in fondo con un segno rosso ▼ invece di schiacciare il resto, così vedi i decimi che guadagni o perdi a ogni giro. La linea della media è quella dei giri normali.
 
 ![img: 41-training-free.png]
 

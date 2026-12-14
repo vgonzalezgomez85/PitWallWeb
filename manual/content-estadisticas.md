@@ -70,7 +70,7 @@ Qué rinde cada carril. Unos carriles son más rápidos que otros. Aquí ves las
 
 **Gap por manga.**
 
-Las vueltas que cada equipo o piloto lleva por detrás del líder **al terminar cada manga**, en una gráfica (una línea por participante, con el líder en 0 arriba) y en una **rejilla** (filas = participantes, columnas = mangas). Es lo mismo que «Gap al líder» y «Gap (rejilla)» de Resultados, pero mientras se corre. Solo cuentan las mangas **terminadas**, y se actualiza al acabar cada una. En la rejilla eliges si el gap es **al líder** o **al de delante**, y puedes marcar de 2 a 4 participantes para ver el gap solo entre ellos. Míralo para saber *en qué manga* ganaste o perdiste terreno.
+Las vueltas que cada equipo o piloto lleva por detrás del líder **al terminar cada manga**, en una gráfica (una línea por participante, con el líder en 0 arriba) y en una **rejilla** (filas = participantes, columnas = mangas). Es lo mismo que «Gap al líder» y «Gap (rejilla)» de Resultados, pero mientras se corre. Solo cuentan las mangas **terminadas**, y se actualiza al acabar cada una. En la rejilla eliges si el gap es **al líder** o **al de delante**, y puedes marcar de 2 a 4 participantes para ver el gap solo entre ellos. Míralo para saber *en qué manga* ganaste o perdiste terreno. La gráfica y la rejilla tienen el selector **Descansos**, como en Resultados: **sin descansos** se compara a igualdad de mangas corridas y el que descansa no se hunde.
 
 **Dispersión por carril.**
 
@@ -287,11 +287,13 @@ Una línea por participante; el eje vertical es la **posición** (P1 arriba). Si
 
 Tu distancia al líder **a lo largo del tiempo** (puedes acotar el rango de mangas). La línea que baja = te acercas; que sube = te alejas. Responde: *¿en qué manga me descolgué o recuperé?*
 
+Con el selector **Descansos** eliges cómo se mira en carreras con descansos. **Con descansos** es el gap al cierre de cada manga: el equipo que descansa se hunde hasta que descansan los demás, y la gráfica sale en dientes de sierra. **Sin descansos** compara a todos **a igualdad de mangas corridas**: el eje pasa a ser «Mangas corridas» y el punto 3 es cada equipo tras *su* tercera manga frente al mejor tras la suya (al pasar el ratón ves qué manga real era). Si todos corren las mismas mangas, el último punto es el gap final real. Una manga con carril asignado y sin vueltas (una avería) cuenta como corrida, así que lo perdido se ve.
+
 ### Gap (rejilla)
 
 ![img: st-gapgrid.png]
 
-La misma idea pero en **tabla**: filas = equipos, columnas = mangas, y cada celda las **vueltas de desventaja** al cierre de esa manga (0 = líder). El **borde dorado** avisa de que hubo **pit-stop** en esa manga. Debajo de cada «M{n}» se ve la **hora real** a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la **medianoche**, su cabecera se resalta en **dorado** para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap **entre ellos** (no solo contra el líder). Con el selector **Gap** cambias entre **al líder** y **al de delante**: las vueltas que te sacaba el que iba justo por delante al cierre de cada manga.
+La misma idea pero en **tabla**: filas = equipos, columnas = mangas, y cada celda las **vueltas de desventaja** al cierre de esa manga (0 = líder). El **borde dorado** avisa de que hubo **pit-stop** en esa manga. Debajo de cada «M{n}» se ve la **hora real** a la que arrancó esa manga (en tu hora local; pasa el ratón para ver fecha y hora completas); si una manga cruza la **medianoche**, su cabecera se resalta en **dorado** para verlo de un vistazo. Puedes elegir 2–4 equipos para ver el gap **entre ellos** (no solo contra el líder). Con el selector **Gap** cambias entre **al líder** y **al de delante**: las vueltas que te sacaba el que iba justo por delante al cierre de cada manga. El selector **Descansos** funciona igual que en la gráfica: **sin descansos**, cada columna es la manga corrida número 1, 2, 3… de cada equipo (sin hora; al pasar el ratón por una celda ves qué manga real era).
 
 ### Estadísticas avanzadas
 

@@ -70,7 +70,7 @@ Quanto rende ogni corsia. Alcune corsie sono più veloci di altre. Qui vedi le d
 
 **Distacco per manche.**
 
-I giri che ogni squadra o pilota ha di ritardo sul leader **alla fine di ogni manche**, in un grafico (una linea per partecipante, con il leader a 0 in alto) e in una **griglia** (righe = partecipanti, colonne = manche). È lo stesso di «Distacco dal leader» e «Distacco (griglia)» in Risultati, ma durante la gara. Contano solo le manche **finite**, e si aggiorna alla fine di ognuna. Nella griglia scegli se il distacco è **dal leader** o **da chi ti precede**, e puoi selezionare da 2 a 4 partecipanti per vedere il distacco solo tra loro. Guardalo per sapere *in quale manche* hai guadagnato o perso terreno.
+I giri che ogni squadra o pilota ha di ritardo sul leader **alla fine di ogni manche**, in un grafico (una linea per partecipante, con il leader a 0 in alto) e in una **griglia** (righe = partecipanti, colonne = manche). È lo stesso di «Distacco dal leader» e «Distacco (griglia)» in Risultati, ma durante la gara. Contano solo le manche **finite**, e si aggiorna alla fine di ognuna. Nella griglia scegli se il distacco è **dal leader** o **da chi ti precede**, e puoi selezionare da 2 a 4 partecipanti per vedere il distacco solo tra loro. Guardalo per sapere *in quale manche* hai guadagnato o perso terreno. Il grafico e la griglia hanno il selettore **Riposi**, come in Risultati: **senza riposi** si confronta a parità di manche corse e chi riposa non sprofonda.
 
 **Dispersione per corsia.**
 
@@ -285,11 +285,13 @@ Una linea per partecipante; l'asse verticale è la **posizione** (P1 in alto). S
 
 La tua distanza dal leader **lungo il tempo** (puoi restringere l'intervallo di manche). La linea che scende = ti avvicini; che sale = ti allontani. Risponde: *in quale manche mi sono staccato o ho recuperato?*
 
+Con il selettore **Riposi** scegli come leggerlo nelle gare con riposi. **Con riposi** è il distacco alla chiusura di ogni manche: la squadra che riposa sprofonda finché non riposano anche le altre, e il grafico viene a dente di sega. **Senza riposi** confronta tutti **a parità di manche corse**: l'asse diventa «Manche corse» e il punto 3 è ogni squadra dopo la *sua* terza manche contro il migliore dopo la sua (passando il mouse vedi quale manche reale era). Se tutti corrono lo stesso numero di manche, l'ultimo punto è il distacco finale reale. Una manche con corsia assegnata e senza giri (un guasto) conta come corsa, così la perdita si vede.
+
 ### Gap (griglia)
 
 ![img: st-gapgrid.png]
 
-La stessa idea ma in **tabella**: righe = squadre, colonne = manche, e ogni cella i **giri di svantaggio** alla chiusura di quella manche (0 = leader). Il **bordo dorato** avvisa che c'è stato un **pit-stop** in quella manche. Sotto ogni «M{n}» compare l'**ora reale** in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la **mezzanotte**, la sua intestazione viene evidenziata in **dorato** per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap **tra di loro** (non solo contro il leader). Con il selettore **Distacco** passi da **dal leader** a **da chi ti precede**: i giri di vantaggio che aveva su di te chi ti stava subito davanti alla chiusura di ogni manche.
+La stessa idea ma in **tabella**: righe = squadre, colonne = manche, e ogni cella i **giri di svantaggio** alla chiusura di quella manche (0 = leader). Il **bordo dorato** avvisa che c'è stato un **pit-stop** in quella manche. Sotto ogni «M{n}» compare l'**ora reale** in cui è partita quella manche (nel tuo fuso orario locale; passa il mouse per vedere data e ora complete); se una manche attraversa la **mezzanotte**, la sua intestazione viene evidenziata in **dorato** per notarlo a colpo d'occhio. Puoi scegliere 2–4 squadre per vedere il gap **tra di loro** (non solo contro il leader). Con il selettore **Distacco** passi da **dal leader** a **da chi ti precede**: i giri di vantaggio che aveva su di te chi ti stava subito davanti alla chiusura di ogni manche. Il selettore **Riposi** funziona come nel grafico: **senza riposi**, ogni colonna è la 1ª, 2ª, 3ª… manche corsa di ogni squadra (senza orario; passando il mouse su una cella vedi quale manche reale era).
 
 ### Statistiche avanzate
 

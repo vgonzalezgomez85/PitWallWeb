@@ -70,7 +70,7 @@ How each lane performs. Some lanes are faster than others. Here you see the diff
 
 **Gap by heat.**
 
-The laps each team or driver is behind the leader **at the end of every heat**, as a chart (one line per entrant, with the leader at 0 at the top) and as a **grid** (rows = entrants, columns = heats). It is the same as «Gap to leader» and «Gap (grid)» in Results, but while the race is running. Only **finished** heats count, and it updates when each one ends. In the grid you choose whether the gap is **to the leader** or **to the car ahead**, and you can tick 2 to 4 entrants to see the gap between them only. Look at it to know *in which heat* you gained or lost ground.
+The laps each team or driver is behind the leader **at the end of every heat**, as a chart (one line per entrant, with the leader at 0 at the top) and as a **grid** (rows = entrants, columns = heats). It is the same as «Gap to leader» and «Gap (grid)» in Results, but while the race is running. Only **finished** heats count, and it updates when each one ends. In the grid you choose whether the gap is **to the leader** or **to the car ahead**, and you can tick 2 to 4 entrants to see the gap between them only. Look at it to know *in which heat* you gained or lost ground. The chart and the grid have the **Rests** selector, as in Results: **without rests** compares after the same number of heats raced, so whoever rests doesn't drop.
 
 **Lap scatter by lane.**
 
@@ -285,11 +285,13 @@ One line per participant; the vertical axis is the **position** (P1 at the top).
 
 Your distance to the leader **over time** (you can restrict the range of heats). The line going down = you close in; going up = you drop away. It answers: *in which heat did I drop off or recover?*
 
+With the **Rests** selector you choose how to read it in races with rests. **With rests** is the gap at the close of each heat: the team that rests drops until the others rest too, so the chart looks like a saw. **Without rests** compares everyone **after the same number of heats raced**: the axis becomes «Heats raced» and point 3 is each team after *its* third heat against the best after theirs (hover to see which real heat it was). If everyone races the same number of heats, the last point is the real final gap. A heat with an assigned lane and no laps (a breakdown) counts as raced, so what was lost shows.
+
 ### Gap (grid)
 
 ![img: st-gapgrid.png]
 
-The same idea but in a **table**: rows = teams, columns = heats, and each cell the **laps of disadvantage** at the close of that heat (0 = leader). The **gold border** warns that there was a **pit-stop** in that heat. Below each «M{n}» you'll see the **real time** that heat started (in your local time; hover to see the full date and time); if a heat crosses **midnight**, its header is highlighted in **gold** so you can spot it at a glance. You can pick 2–4 teams to see the gap **between them** (not just against the leader). With the **Gap** selector you switch between **to the leader** and **to the car ahead**: the laps the car just in front had on you at the end of each heat.
+The same idea but in a **table**: rows = teams, columns = heats, and each cell the **laps of disadvantage** at the close of that heat (0 = leader). The **gold border** warns that there was a **pit-stop** in that heat. Below each «M{n}» you'll see the **real time** that heat started (in your local time; hover to see the full date and time); if a heat crosses **midnight**, its header is highlighted in **gold** so you can spot it at a glance. You can pick 2–4 teams to see the gap **between them** (not just against the leader). With the **Gap** selector you switch between **to the leader** and **to the car ahead**: the laps the car just in front had on you at the end of each heat. The **Rests** selector works as in the chart: **without rests**, each column is each team's 1st, 2nd, 3rd… heat raced (no time; hover a cell to see which real heat it was).
 
 ### Advanced statistics
 

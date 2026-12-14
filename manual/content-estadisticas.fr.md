@@ -70,7 +70,7 @@ Le rendement de chaque voie. Certaines voies sont plus rapides que d'autres. Ici
 
 **Écart par manche.**
 
-Les tours de retard de chaque équipe ou pilote sur le leader **à la fin de chaque manche**, en graphique (une ligne par participant, le leader à 0 en haut) et en **grille** (lignes = participants, colonnes = manches). C'est la même chose que « Écart au leader » et « Écart (grille) » dans Résultats, mais pendant la course. Seules les manches **terminées** comptent, et la vue se met à jour à la fin de chacune. Dans la grille, tu choisis si l'écart est **au leader** ou **à celui de devant**, et tu peux cocher de 2 à 4 participants pour voir l'écart entre eux seulement. Regarde-le pour savoir *dans quelle manche* tu as gagné ou perdu du terrain.
+Les tours de retard de chaque équipe ou pilote sur le leader **à la fin de chaque manche**, en graphique (une ligne par participant, le leader à 0 en haut) et en **grille** (lignes = participants, colonnes = manches). C'est la même chose que « Écart au leader » et « Écart (grille) » dans Résultats, mais pendant la course. Seules les manches **terminées** comptent, et la vue se met à jour à la fin de chacune. Dans la grille, tu choisis si l'écart est **au leader** ou **à celui de devant**, et tu peux cocher de 2 à 4 participants pour voir l'écart entre eux seulement. Regarde-le pour savoir *dans quelle manche* tu as gagné ou perdu du terrain. Le graphique et la grille ont le sélecteur **Repos**, comme dans Résultats : **sans repos**, on compare à nombre égal de manches courues et celui qui se repose ne plonge pas.
 
 **Dispersion par voie.**
 
@@ -285,11 +285,13 @@ Une ligne par participant ; l'axe vertical est la **position** (P1 en haut). Si 
 
 Ta distance au leader **au fil du temps** (tu peux borner la plage de manches). La ligne qui baisse = tu te rapproches ; qui monte = tu t'éloignes. Il répond : *à quelle manche ai-je décroché ou récupéré ?*
 
+Avec le sélecteur **Repos** tu choisis comment le lire dans les courses avec repos. **Avec repos**, c'est l'écart à la clôture de chaque manche : l'équipe qui se repose plonge jusqu'à ce que les autres se reposent aussi, et le graphique fait des dents de scie. **Sans repos** compare tout le monde **à nombre égal de manches courues** : l'axe devient « Manches courues » et le point 3 est chaque équipe après *sa* troisième manche face au meilleur après la sienne (au survol, tu vois de quelle manche réelle il s'agit). Si tous courent le même nombre de manches, le dernier point est l'écart final réel. Une manche avec couloir attribué et sans tours (une panne) compte comme courue : la perte se voit.
+
 ### Écart (grille)
 
 ![img: st-gapgrid.png]
 
-La même idée mais en **tableau** : lignes = équipes, colonnes = manches, et chaque cellule les **tours de retard** à la clôture de cette manche (0 = leader). Le **bord doré** signale qu'il y a eu un **pit-stop** dans cette manche. Sous chaque « M{n} » figure l'**heure réelle** de départ de cette manche (dans ton heure locale ; survole pour voir la date et l'heure complètes) ; si une manche franchit **minuit**, son en-tête est surligné en **doré** pour le repérer d'un coup d'œil. Tu peux choisir 2 à 4 équipes pour voir l'écart **entre elles** (pas seulement contre le leader). Avec le sélecteur **Écart**, tu passes de **au leader** à **à celui de devant** : les tours d'avance qu'avait sur toi celui qui te précédait à la clôture de chaque manche.
+La même idée mais en **tableau** : lignes = équipes, colonnes = manches, et chaque cellule les **tours de retard** à la clôture de cette manche (0 = leader). Le **bord doré** signale qu'il y a eu un **pit-stop** dans cette manche. Sous chaque « M{n} » figure l'**heure réelle** de départ de cette manche (dans ton heure locale ; survole pour voir la date et l'heure complètes) ; si une manche franchit **minuit**, son en-tête est surligné en **doré** pour le repérer d'un coup d'œil. Tu peux choisir 2 à 4 équipes pour voir l'écart **entre elles** (pas seulement contre le leader). Avec le sélecteur **Écart**, tu passes de **au leader** à **à celui de devant** : les tours d'avance qu'avait sur toi celui qui te précédait à la clôture de chaque manche. Le sélecteur **Repos** fonctionne comme dans le graphique : **sans repos**, chaque colonne est la 1re, 2e, 3e… manche courue de chaque équipe (sans heure ; au survol d'une cellule, tu vois de quelle manche réelle il s'agit).
 
 ### Statistiques avancées
 

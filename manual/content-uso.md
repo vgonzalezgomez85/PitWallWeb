@@ -473,7 +473,7 @@ Elige la modalidad, asigna los carriles y pulsa **Empezar**. El cronometraje en 
 - la **última vuelta** y su diferencia con la mejor;
 - la fila **Mejor / Media / Récord**;
 - las **10 últimas vueltas** (la más reciente arriba) o, si lo eliges en **Ajustes → Preferencias → «Historial de vueltas en entrenos»**, las **10 mejores**, de mejor a peor; en grande y cada una con su número de vuelta delante (con un entreno ya abierto, el cambio se ve al recargar);
-- un **gráfico de ritmo** con las líneas de mejor vuelta y media: al pasar el ratón (o el dedo) por un punto ves el número de vuelta, su tiempo y cuánto se aleja de la mejor.
+- un **gráfico de ritmo** con las líneas de mejor vuelta y media: al pasar el ratón (o el dedo) por un punto ves el número de vuelta, su tiempo y cuánto se aleja de la mejor. La escala se ajusta a tus vueltas normales: una vuelta mucho más lenta (una salida, un cambio de coche) cae al fondo con una marca roja ▼ en vez de aplastar el resto, y así se ven las décimas que ganas o pierdes en cada vuelta. La línea de media es la de las vueltas normales.
 
 ![img: 41-training-free.png]
 
