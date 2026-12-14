@@ -333,6 +333,12 @@ En carreras por equipos existe además la **clasificación Le Mans**: la general
 
 El **gap** de esta tabla se lee **"a 2,8 v (35,5\")"**: la distancia en vueltas **con su coma** y, entre paréntesis, lo que costaría recuperarla a tu ritmo. Y si una estimada lleva **asterisco naranja**, esa cifra aún es **provisional** (primera manga sin pasar del 60 %).
 
+### El Excel de resultados
+
+Con **Exportar ▾ → Excel** (con la carrera parada o terminada) te llevas los resultados a una hoja de cálculo: **Resultados** (la parrilla por carril), **Clasificación**, **Clasif. por carril**, **Mejor vuelta**, **Por carril** (una fila por participante, carril y manga), **Pilotos** en las resistencias por equipos y, al final, **una hoja por equipo o piloto** con su carrera vuelta a vuelta. En esa hoja cada vuelta va en la columna de su carril, con la **media** de cada columna al pie, y debajo una segunda tabla da la **diferencia** de cada vuelta con esa media (en verde si fue más rápida, en rojo si fue más lenta). Las salidas se marcan en rojo y los pit-stops en naranja.
+
+**Con pasadas o repetición de carril** (cuando cada equipo vuelve varias veces al mismo carril, como en una resistencia), cada pasada tiene su propia columna —**«Pista 1 · 1ª»**, **«Pista 1 · 2ª»**…, las mismas que en la hoja Resultados— y una fila bajo la cabecera dice **en qué manga** fue. La media y la diferencia son de cada pasada, así que puedes comparar cómo fue el mismo carril en cada vuelta de la rotación. Sin repetición de carril hay una columna por pista.
+
 > **Iconos y colores que verás:** punto azul + **MEJOR** = vuelta rápida de ese carril · rectángulo azul = carril de salida · **borde dorado** = hubo pit-stop en esa manga · tendencia **▲/▼** = subiste/bajaste respecto a la manga anterior.
 
 ## 10. Glosario

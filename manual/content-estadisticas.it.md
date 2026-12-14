@@ -331,6 +331,12 @@ Nelle gare a squadre esiste inoltre la **classifica Le Mans**: la generale in gr
 
 Il **gap** di questa tabella si legge **"a 2,8 v (35,5\")"**: la distanza in giri **con la sua virgola** e, tra parentesi, quanto costerebbe recuperarla al tuo ritmo. E se una stima porta un **asterisco arancione**, quella cifra è ancora **provvisoria** (prima manche, non ancora oltre il 60 %).
 
+### L’Excel dei risultati
+
+Con **Esporta ▾ → Excel** (con la gara ferma o finita) porti i risultati in un foglio di calcolo: **Risultati** (la griglia per corsia), **Classifica**, **Classifica per corsia**, **Giro migliore**, **Per corsia** (una riga per partecipante, corsia e manche), **Piloti** negli endurance a squadre e, alla fine, **un foglio per squadra o pilota** con la sua gara giro per giro. In quel foglio ogni giro va nella colonna della sua corsia, con la **media** di ogni colonna in fondo, e sotto una seconda tabella dà la **differenza** di ogni giro da quella media (in verde se più veloce, in rosso se più lento). Le uscite sono segnate in rosso e i pit-stop in arancione.
+
+**Con passaggi o ripetizione di corsia** (quando ogni squadra torna più volte sulla stessa corsia, come in un endurance), ogni passaggio ha la sua colonna —**«Pista 1 · 1ª»**, **«Pista 1 · 2ª»**…, le stesse del foglio Risultati— e una riga sotto l’intestazione dice **in quale manche** è stato. Media e differenza sono di ogni passaggio, così puoi confrontare come è andata la stessa corsia in ogni giro della rotazione. Senza ripetizione di corsia c’è una colonna per pista.
+
 > **Icone e colori che vedrai:** punto blu + **MIGLIORE** = giro veloce di quella corsia · rettangolo blu = corsia di partenza · **bordo dorato** = c'è stato un pit-stop in quella manche · tendenza **▲/▼** = sei salito/sceso rispetto alla manche precedente.
 
 ## 10. Glossario

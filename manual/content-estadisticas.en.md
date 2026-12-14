@@ -331,6 +331,12 @@ In team races there's also the **Le Mans classification**: the overall in large,
 
 The **gap** in this table reads **"a 2,8 v (35,5\")"**: the distance in laps **with its fraction** and, in brackets, what it would cost to make it up at your pace. And if an estimate carries an **orange asterisk**, that figure is still **provisional** (first heat, not yet past 60 %).
 
+### The results Excel
+
+With **Export ▾ → Excel** (with the race stopped or finished) you take the results to a spreadsheet: **Results** (the grid by lane), **Standings**, **Standings by lane**, **Best lap**, **Per lane** (one row per participant, lane and heat), **Drivers** in team endurance races and, at the end, **one sheet per team or driver** with their race lap by lap. In that sheet each lap goes in its lane's column, with each column's **average** at the bottom, and a second table below gives each lap's **difference** from that average (green if faster, red if slower). Offs are marked in red and pit stops in orange.
+
+**With passes or lane repeats** (when each team comes back to the same lane several times, as in an endurance race), each pass gets its own column —**«Lane 1 · 1ª»**, **«Lane 1 · 2ª»**…, the same as in the Results sheet— and a row under the header says **which heat** it was. The average and the difference are per pass, so you can compare how the same lane went in each round of the rotation. Without lane repeats there is one column per lane.
+
 > **Icons and colors you'll see:** blue dot + **BEST** = fastest lap of that lane · blue rectangle = starting lane · **gold border** = there was a pit-stop in that heat · trend **▲/▼** = you went up/down compared to the previous heat.
 
 ## 10. Glossary

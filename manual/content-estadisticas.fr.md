@@ -331,6 +331,12 @@ Dans les courses par équipes existe en plus le **classement Le Mans** : le gén
 
 L'**écart** de ce tableau se lit **« a 2,8 v (35,5\") »** : la distance en tours **avec sa virgule** et, entre parenthèses, ce qu'il en coûterait de la rattraper à ton rythme. Et si une estimation porte un **astérisque orange**, ce chiffre est encore **provisoire** (première manche, pas encore au-delà de 60 %).
 
+### L’Excel des résultats
+
+Avec **Exporter ▾ → Excel** (course arrêtée ou terminée) tu emportes les résultats dans un tableur : **Résultats** (la grille par voie), **Classement**, **Classement par voie**, **Meilleur tour**, **Par voie** (une ligne par participant, voie et manche), **Pilotes** dans les endurances par équipes et, à la fin, **une feuille par équipe ou pilote** avec sa course tour par tour. Dans cette feuille chaque tour va dans la colonne de sa voie, avec la **moyenne** de chaque colonne en bas, et en dessous un second tableau donne l’**écart** de chaque tour avec cette moyenne (en vert s’il est plus rapide, en rouge s’il est plus lent). Les sorties sont marquées en rouge et les pit-stops en orange.
+
+**Avec passages ou répétition de voie** (quand chaque équipe revient plusieurs fois sur la même voie, comme en endurance), chaque passage a sa propre colonne —**« Pista 1 · 1ª »**, **« Pista 1 · 2ª »**…, les mêmes que dans la feuille Résultats— et une ligne sous l’en-tête indique **dans quelle manche** il a eu lieu. La moyenne et l’écart sont ceux de chaque passage : tu peux comparer comment s’est passée la même voie à chaque tour de la rotation. Sans répétition de voie, il y a une colonne par piste.
+
 > **Icônes et couleurs que tu verras :** point bleu + **MEILLEUR** = meilleur tour de cette voie · rectangle bleu = voie de départ · **bord doré** = il y a eu un pit-stop dans cette manche · tendance **▲/▼** = tu es monté/descendu par rapport à la manche précédente.
 
 ## 10. Glossaire
